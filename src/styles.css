@@ -77,6 +77,27 @@ a {
   margin-right: 0.45rem;
 }
 
+.nav-link {
+  border-radius: 6px;
+  padding: 0.5rem 0.75rem;
+  color: #d4d4d8;
+  font-size: 0.875rem;
+  transition:
+    background 180ms ease,
+    color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.nav-link:hover,
+.nav-link-active {
+  background: rgba(255, 255, 255, 0.07);
+  color: #ffffff;
+}
+
+.nav-link-active {
+  box-shadow: inset 0 -1px 0 rgba(155, 248, 255, 0.42);
+}
+
 .typing-line {
   position: relative;
   overflow: hidden;
@@ -158,6 +179,31 @@ a {
   padding: 96px 0;
 }
 
+.page-shell {
+  min-height: 100vh;
+  padding-top: 128px;
+}
+
+.page-hero h1 {
+  max-width: 920px;
+  font-size: clamp(2.75rem, 6vw, 6rem);
+  font-weight: 650;
+  line-height: 0.98;
+}
+
+.scroll-scanline {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 64px;
+  z-index: 49;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #9bf8ff, #fff3c4, transparent);
+  box-shadow: 0 0 24px rgba(155, 248, 255, 0.48);
+  pointer-events: none;
+  transform: scaleX(0);
+}
+
 .parallax-section {
   overflow: visible;
 }
@@ -206,6 +252,129 @@ a {
   border-radius: 999px;
   background: #9bf8ff;
   box-shadow: 0 0 18px rgba(155, 248, 255, 0.8);
+}
+
+.about-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(420px, 1fr);
+  gap: clamp(36px, 7vw, 96px);
+  align-items: start;
+}
+
+.about-copy {
+  position: sticky;
+  top: 112px;
+  align-self: start;
+}
+
+.about-copy-line {
+  background-image: linear-gradient(90deg, rgba(155, 248, 255, 0.16), rgba(255, 243, 196, 0.1));
+  background-repeat: no-repeat;
+  background-size: 0 100%;
+  border-radius: 6px;
+  padding: 0.05rem 0.1rem;
+}
+
+.interest-pill {
+  display: flex;
+  min-height: 62px;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  padding: 14px 16px;
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.075), rgba(255, 255, 255, 0.03)),
+    rgba(0, 0, 0, 0.22);
+  color: #e7f8f8;
+  line-height: 1.45;
+  backdrop-filter: blur(20px);
+}
+
+.interest-pill svg {
+  flex: 0 0 auto;
+  color: #fff3c4;
+}
+
+.floating-photo-field {
+  position: relative;
+  min-height: 860px;
+  perspective: 1200px;
+}
+
+.about-photo-card {
+  position: absolute;
+  z-index: 1;
+  width: min(64vw, 360px);
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 8px;
+  background: rgba(4, 8, 12, 0.72);
+  box-shadow:
+    0 26px 90px rgba(0, 0, 0, 0.38),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  transform-style: preserve-3d;
+  animation: float-card 7s ease-in-out infinite;
+  backdrop-filter: blur(18px);
+  will-change: transform;
+}
+
+.about-photo-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(135deg, rgba(155, 248, 255, 0.2), transparent 28%, rgba(255, 243, 196, 0.13));
+  mix-blend-mode: screen;
+  opacity: 0.72;
+  pointer-events: none;
+}
+
+.about-photo-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  filter: saturate(0.9) contrast(1.06);
+}
+
+.about-photo-card figcaption {
+  position: relative;
+  z-index: 2;
+  min-height: 86px;
+  padding: 16px;
+  color: #d7eeee;
+  font-size: 0.86rem;
+  line-height: 1.55;
+}
+
+.about-photo-card-1 {
+  left: 0;
+  top: 18px;
+}
+
+.about-photo-card-2 {
+  right: 0;
+  top: 240px;
+  animation-delay: -2.1s;
+}
+
+.about-photo-card-3 {
+  left: 16%;
+  top: 520px;
+  animation-delay: -4.2s;
+}
+
+@keyframes float-card {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+
+  50% {
+    translate: 0 -18px;
+  }
 }
 
 .project-grid {
@@ -364,6 +533,11 @@ a {
   backdrop-filter: blur(24px);
 }
 
+.page-shell .contact-band {
+  width: 100%;
+  margin: 0;
+}
+
 .contact-band h2 {
   max-width: 780px;
   font-size: clamp(2rem, 4vw, 4rem);
@@ -379,6 +553,19 @@ a {
 }
 
 @media (max-width: 1100px) {
+  .about-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .about-copy {
+    position: relative;
+    top: auto;
+  }
+
+  .floating-photo-field {
+    min-height: 760px;
+  }
+
   .project-grid,
   .stack-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -397,6 +584,27 @@ a {
   .section-wrap {
     width: min(100% - 32px, 1280px);
     padding: 72px 0;
+  }
+
+  .page-shell {
+    padding-top: 112px;
+  }
+
+  .page-hero h1 {
+    font-size: clamp(2.4rem, 15vw, 4rem);
+  }
+
+  .floating-photo-field {
+    min-height: 1040px;
+  }
+
+  .about-photo-card {
+    position: relative;
+    left: auto;
+    right: auto;
+    top: auto;
+    width: 100%;
+    margin-bottom: 22px;
   }
 
   .project-grid,
@@ -441,7 +649,9 @@ a {
   .parallax-foreground,
   .parallax-console-layer,
   .parallax-section-content,
-  .section-parallax-ruler {
+  .section-parallax-ruler,
+  .about-photo-card {
     transform: none !important;
+    animation: none;
   }
 }
