@@ -703,7 +703,7 @@ function PageHero({
   return (
     <div className="page-hero page-reveal">
       <div className="mb-4 flex items-center gap-2 text-sm uppercase tracking-[0.22em] text-cyan-100">
-        <span className="grid h-9 w-9 place-items-center rounded-md border border-white/10 bg-white/[0.06] text-cyan-100">
+        <span className="grid h-9 w-9 place-items-center rounded-md border border-white/10 bg-white/6 text-cyan-100">
           {icon}
         </span>
         {eyebrow}
@@ -726,7 +726,7 @@ function SectionTitle({
     <div className="mb-9 flex max-w-4xl items-end justify-between gap-6 page-reveal">
       <div>
         <div className="mb-4 flex items-center gap-2 text-sm uppercase tracking-[0.22em] text-cyan-100">
-          <span className="grid h-9 w-9 place-items-center rounded-md border border-white/10 bg-white/[0.06] text-cyan-100">
+          <span className="grid h-9 w-9 place-items-center rounded-md border border-white/10 bg-white/6 text-cyan-100">
             {icon}
           </span>
           {eyebrow}
