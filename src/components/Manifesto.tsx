@@ -2,7 +2,7 @@ import { motion } from "motion/react";
 
 const lines = [
   { lead: "I build", hit: "frontend.", color: "var(--blue-1)" },
-  { lead: "I build", hit: "backend.", color: "#fdba74" },
+  { lead: "I build", hit: "backend.", color: "#5eead4" },
   { lead: "I build", hit: "everything.", color: "var(--blue-2)" },
 ];
 

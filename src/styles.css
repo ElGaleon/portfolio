@@ -1,7 +1,7 @@
 @import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@100..800&family=Syne:wght@400;600;800&family=Inter:wght@300;400;500&display=swap");
 @import "tailwindcss";
 
-:root { --bg: #0a0a0a; --surface: #141414; --text: #f2f2f0; --muted: #8b8b88; --stroke: #292929; --blue-1: #fb923c; --blue-2: #ea580c; font-family: "Inter", sans-serif; --font-display: "Syne", sans-serif; --font-mono: "JetBrains Mono", monospace; color: var(--text); background: var(--bg); font-synthesis: none; text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; }
+:root { --bg: #0a0a0a; --surface: #141414; --text: #f2f2f0; --muted: #8b8b88; --stroke: #292929; --blue-1: #2dd4bf; --blue-2: #0d9488; font-family: "Inter", sans-serif; --font-display: "Syne", sans-serif; --font-mono: "JetBrains Mono", monospace; color: var(--text); background: var(--bg); font-synthesis: none; text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body { margin: 0; min-width: 320px; background: var(--bg); color: var(--text); }
@@ -21,7 +21,7 @@ em { font-family: var(--font-display); font-style: normal; font-weight: 600; col
 .loading-word { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; padding-top: 150px; font: 600 clamp(2.4rem, 7vw, 5rem) var(--font-display); color: rgba(242,242,240,.8); pointer-events: none; }
 .loading-count { align-self: flex-end; margin-bottom: 14px; font: 600 clamp(3.6rem, 10vw, 8rem)/1 var(--font-display); font-variant-numeric: tabular-nums; }
 .loading-progress { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: rgba(41,41,41,.5); }
-.loading-progress span { display: block; height: 100%; transform-origin: left; background: linear-gradient(90deg, var(--blue-1), var(--blue-2)); box-shadow: 0 0 8px rgba(251,146,60,.35); }
+.loading-progress span { display: block; height: 100%; transform-origin: left; background: linear-gradient(90deg, var(--blue-1), var(--blue-2)); box-shadow: 0 0 8px rgba(45,212,191,.35); }
 
 /* nav */
 .site-nav { position: fixed; top: 17px; left: 0; right: 0; z-index: 50; display: flex; justify-content: center; padding: 0 16px; }
@@ -215,7 +215,7 @@ em { font-family: var(--font-display); font-style: normal; font-weight: 600; col
 .site-nav.is-loading .heatmap-logo { opacity: 0; }
 .loading-logo { width: 311px; height: 170px; }
 .loading-ascii, .loading-real { position: absolute; inset: 0; transition: opacity .5s ease; }
-.loading-real { opacity: 0; transition-delay: .45s; background: linear-gradient(160deg, #fdba74, #fb923c 45%, #ea580c); -webkit-mask: url(/logo.svg) center / 100% 100% no-repeat; mask: url(/logo.svg) center / 100% 100% no-repeat; }
+.loading-real { opacity: 0; transition-delay: .45s; background: linear-gradient(160deg, #5eead4, #2dd4bf 45%, #0d9488); -webkit-mask: url(/logo.svg) center / 100% 100% no-repeat; mask: url(/logo.svg) center / 100% 100% no-repeat; }
 .loading-ascii.is-done { opacity: 0; transition-delay: .45s; }
 .loading-real.is-done { opacity: 1; }
 .heatmap-logo { transition: opacity .6s ease, transform .25s ease; }

@@ -38,7 +38,7 @@ export function AsciiLogo() {
         const wave = .5 + .5 * Math.sin(t / 1400 + c.phase + c.x / 90);
         c.heat = Math.max(c.heat * .992, near);
         const lvl = Math.min(1, .45 + .2 * wave + c.heat * .9);
-        ctx.fillStyle = c.heat > .03 ? `rgba(251,146,60,${.2 + c.heat * .75})` : `rgba(242,242,240,${.2 + .15 * wave})`;
+        ctx.fillStyle = c.heat > .03 ? `rgba(45,212,191,${.2 + c.heat * .75})` : `rgba(242,242,240,${.2 + .15 * wave})`;
         ctx.fillText(RAMP[Math.max(1, Math.round(lvl * (RAMP.length - 1)))], c.x, c.y);
       }
     };

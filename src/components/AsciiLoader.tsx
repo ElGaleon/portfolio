@@ -14,7 +14,7 @@ export function AsciiLoader({ progress, done }: { progress: number; done: boolea
     if (!canvas) return;
     const ctx = canvas.getContext("2d")!, { progress: p, w, h, dpr, tint } = state.current;
     const mix = (a: number, b: number) => Math.round(a + (b - a) * tint);
-    const rgb = `${mix(242, 251)},${mix(242, 146)},${mix(240, 60)}`;
+    const rgb = `${mix(242, 45)},${mix(242, 212)},${mix(240, 191)}`;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.clearRect(0, 0, w, h);
     ctx.font = `${CH - 1}px "JetBrains Mono", monospace`;
@@ -49,7 +49,7 @@ export function AsciiLoader({ progress, done }: { progress: number; done: boolea
   }, []);
 
   useEffect(draw, [progress]);
-  // when loading ends the characters turn orange
+  // when loading ends the characters turn teal
   useEffect(() => {
     if (!done) return;
     const t0 = performance.now();

@@ -29,8 +29,8 @@ export interface PrismGradientProps {
 }
 
 const PRISM = {
-  dark: ["#050505", "#F97316", "#FFFFFF"],
-  light: ["#FAFAFA", "#F97316", "#050505"],
+  dark: ["#050505", "#14B8A6", "#FFFFFF"],
+  light: ["#FAFAFA", "#14B8A6", "#050505"],
   rotation: -50,
   proportion: 1,
   scale: 0.01,
@@ -217,7 +217,7 @@ export function PrismGradient({
       style={{ borderRadius: radius, ...style }}
     >
       {webglFailed ? (
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_55%_45%,#f97316_0%,#050505_48%,#fff_100%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_55%_45%,#14b8a6_0%,#050505_48%,#fff_100%)]" />
       ) : (
         <canvas ref={canvasRef} className="block size-full" />
       )}
