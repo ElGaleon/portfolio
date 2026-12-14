@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="688" height="376" viewBox="-26 0 172 94" fill="none" stroke="#111" stroke-width="12" stroke-linejoin="miter" stroke-miterlimit="10">
+  <defs><clipPath id="c"><path clip-rule="evenodd" d="M-30,0H150V86H-30Z M32,70H62V74H32Z"/></clipPath></defs>
+  <g clip-path="url(#c)">
+    <polyline points="-26,96 60,10 146,96"/>
+    <polyline points="123.37,96 60,32.63 12.63,80 84.74,80 60,55.26 40,75.26"/>
+  </g>
+</svg>

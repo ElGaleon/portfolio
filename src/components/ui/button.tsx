@@ -4,15 +4,15 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "../../lib/utils";
 
 const buttonVariants = cva(
-  "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50",
+  "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#24231f]/20 focus-visible:ring-offset-2 active:scale-[0.98] disabled:pointer-events-none disabled:opacity-50",
   {
     variants: {
       variant: {
         default:
-          "bg-white !text-[#050608] shadow-[0_18px_70px_rgba(255,255,255,0.16)] hover:bg-zinc-200 [&_svg]:text-[#050608]",
+          "bg-[#24231f] !text-white hover:bg-[#3a3831] [&_svg]:text-white",
         glass:
-          "border border-white/12 bg-white/[0.07] text-white backdrop-blur-xl hover:bg-white/[0.12]",
-        ghost: "text-zinc-300 hover:bg-white/[0.08] hover:text-white",
+          "border border-[#ded9cc] bg-white/55 text-[#24231f] backdrop-blur-xl hover:border-[#c9c2b3] hover:bg-white",
+        ghost: "text-[#5f5b52] hover:bg-[#ebe7db] hover:text-[#24231f]",
       },
       size: {
         default: "h-11 px-5 py-2",

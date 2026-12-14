@@ -9,7 +9,6 @@ export default defineConfig({
       output: {
         manualChunks: {
           animation: ["gsap", "motion"],
-          three: ["three"],
         },
       },
     },
