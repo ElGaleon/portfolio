@@ -160,7 +160,7 @@ export const projects: Project[] = [
   },
 ];
 export const experience = [
-  { role: "Full Stack Software Engineer", org: "Akkodis · Logistics client", period: "Nov 2026 — Present", text: "End-to-end development of the Eagle Eye computer vision platform for a client in logistics, within their R&D department, covering the NestJS backend, the Vue.js frontend and the integrations with the client's systems. I work in an Agile Scrum environment managed through Azure DevOps.", points: ["Deliver new features and enhancements across backend (NestJS) and frontend (Vue.js), released within Scrum sprints, with unit, integration and e2e tests.", "Refactor the UI/UX to make the interface more intuitive, consistent and maintainable, and reduce open defects through systematic bug fixing.", "Manage HLS video streaming and TCP/IP communication with connected devices, and build the integrations with the client's systems.", "Implement CI/CD pipelines."], tags: ["NestJS", "Vue.js", "TypeScript", "HLS", "TCP/IP", "Azure DevOps", "CI/CD"] },
+  { role: "Full Stack Software Engineer", org: "Akkodis · Logistics client", period: "Nov 2026 — Present", text: "End-to-end development of the Eagle Eye computer vision platform for a client in logistics, within their R&D department, covering the NestJS backend, the Vue.js frontend and the integrations with the client's systems. I work in an Agile Scrum environment managed through Azure DevOps.", points: ["Deliver new features and enhancements across backend (NestJS) and frontend (Vue.js), released within Scrum sprints, with unit, integration and e2e tests.", "Refactor the UI/UX to make the interface more intuitive, consistent and maintainable, and reduce open defects through systematic bug fixing.", "Manage HLS video streaming and TCP/IP communication with connected devices, and build the integrations with the client's systems.", "Design the communication between frontend, backend and devices with WebSocket for real-time updates, plus REST and GraphQL APIs.", "Implement CI/CD pipelines."], tags: ["NestJS", "Vue.js", "TypeScript", "WebSocket", "REST", "GraphQL", "HLS", "TCP/IP", "Azure DevOps", "CI/CD"] },
   { role: "Full Stack Software Engineer", org: "Xenia Reply", period: "Dec 2022 — Nov 2026", text: "I contribute to multiple telemedicine products in an Agile environment, with monorepos and microservices. On PRT, the main regional telemedicine platform on Google Cloud Platform, I develop end-to-end clinical workflows. I also independently managed MTB, an application for discussing complex oncology cases with a panel of specialists.", points: ["Frontend: Angular interfaces for PRT and React for MTB, WCAG refactoring of shared components, Figma prototypes, Storybook documentation and Jitsi Meet video calls.", "Backend: Java 21 and Spring Boot features, API endpoints and business logic, MongoDB aggregation pipelines, database migrations, RabbitMQ messaging and a Python microservice for DICOM anonymization.", "DevOps: MTB deployed on client infrastructure with Keycloak (OAuth 2.0, MFA) and NGINX as API gateway, plus Jenkins CI/CD pipelines.", "Mobile and quality: Flutter app with native medical-device integrations, and unit, integration and end-to-end tests."], tags: ["Angular", "React", "TypeScript", "Java 21", "Spring Boot", "Python", "MongoDB", "PostgreSQL", "Flutter"] },
   { role: "Mobile Developer Intern", org: "DeaSoftware", period: "Feb 2022 — Sep 2022", text: "Cross-platform mobile apps with Instant Developer Cloud, including an attendance tracker for an ultimate frisbee event that became the subject of my bachelor's thesis.", tags: ["Instant Developer Cloud", "HTML", "CSS", "JavaScript"] },
 ];
@@ -171,18 +171,10 @@ export const education = [
 export const certifications = [
   { role: "Google UX Certificate", org: "Google", period: "Dec 2024", text: "Wireframing, prototyping, and accessible interface design." },
 ];
-export const explorations = [
-  "https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=700&q=85",
-  "https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=700&q=85",
-  "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=700&q=85",
-  "https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=700&q=85",
-  "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=85",
-  "https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=700&q=85",
-];
 
 export const stack = [
-  { group: "Frontend", text: "Accessible interfaces for clinical workflows, from documented components to tested interfaces.", items: ["Angular", "React", "Vue.js", "TypeScript", "WCAG", "Storybook", "Jest", "Cypress"] },
-  { group: "Backend", text: "APIs and microservices that hold up, from the data schema to the message queue between services.", items: ["NestJS", "Java", "Spring Boot", "Python", "PostgreSQL", "MongoDB", "RabbitMQ"] },
-  { group: "DevOps", text: "Containers, clusters and pipelines, with metrics so a problem shows before a user reports it.", items: ["Docker", "NGINX", "Kubernetes", "K3s", "Knative", "Prometheus", "Grafana", "Jenkins"] },
+  { group: "Frontend", text: "Accessible interfaces for clinical workflows, from documented components to tested interfaces.", items: ["Angular", "React", "Vue.js", "TypeScript", "UI/UX", "WCAG", "Storybook", "Jest", "Cypress"] },
+  { group: "Backend", text: "APIs and microservices that hold up, from the data schema to the message queue between services.", items: ["NestJS", "Java", "Spring Boot", "Python", "REST", "GraphQL", "PostgreSQL", "MongoDB", "RabbitMQ"] },
+  { group: "DevOps", text: "Containers, clusters and pipelines, with metrics so a problem shows before a user reports it.", items: ["Docker", "NGINX", "Caddy", "Kubernetes", "K3s", "Knative", "Prometheus", "Grafana", "Jenkins"] },
   { group: "Mobile", text: "Flutter apps with native integrations, including medical devices.", items: ["Flutter", "Dart", "Native integrations"] },
 ];

@@ -34,7 +34,7 @@ export function Home() {
     <Manifesto />
     <WorkWith />
     <section id="featured" className="section container"><SectionHeader eyebrow="Selected projects" title={<>Featured <em>projects</em></>} text="A selection of projects I've worked on, from concept to launch." action="View all projects" to="/projects" /><ProjectList /></section>
-    <section className="section about-teaser container"><motion.div className="reveal" initial={{ opacity: 0, y: 28 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: "-100px" }} transition={{ duration: .8 }}><p>Away from the keyboard I design jersey kits, shoot photographs, follow sport and chase good music.</p><Link className="text-link" to="/about">The rest of the story <ArrowUpRight size={15} /></Link></motion.div></section>
+    <section className="section about-teaser container"><motion.div className="reveal" initial={{ opacity: 0, y: 28 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: "-100px" }} transition={{ duration: .8 }}><p>Away from the keyboard I design jersey kits, follow sport and chase good music.</p><Link className="text-link" to="/about">The rest of the story <ArrowUpRight size={15} /></Link></motion.div></section>
     </PixelField>
   </>;
 }
